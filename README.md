@@ -16,5 +16,5 @@
 
 ## สมาชิก
 - ศศิวิตรา วงษ์รุ่งอรุณเลิศ : FizzBuzz Logic
-- พชรดนัย สุดช่ติ : Buzz & FizzBuzz Logic
-- ทัตพิชา วะสาร : Unit Testing & Integration
+- ทัตพิชา วะสาร : Buzz & FizzBuzz Logic
+- พชรดนัย สุดชาติ  : Unit Testing & Integration

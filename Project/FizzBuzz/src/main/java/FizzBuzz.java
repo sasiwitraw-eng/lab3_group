@@ -1,0 +1,16 @@
+public class FizzBuzz {
+
+    // รับตัวเลข แล้วคืนค่าเป็นข้อความ
+    public static String convert(int number) {
+        if (number % 3 == 0) {
+            return "Fizz";
+        }
+        return String.valueOf(number);
+    }
+
+    public static void main(String[] args) {
+        for (int i = 1; i <= 100; i++) {
+            System.out.println(convert(i));
+        }
+    }
+}

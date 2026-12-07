@@ -1,8 +1,8 @@
 | No. | Name | Student ID | Responsibility | Branches |
 |---|---|---|---|---|
 | 1 | ศศิวิตรา วงษ์รุ่งอรุณเลิศ | 67338602-6 | FizzBuzz Logic |Sasiwita_6026|
-| 2 |  ทัตพิชา วะสาร |  673380584-2| Buzz & FizzBuzz Logic |Phacharadanai_5931|
-| 3 | พชรดนัย สุดชาติ | 673380593-1 | Unit Testing & Integration |
+| 2 |  ทัตพิชา วะสาร |  673380584-2| Buzz & FizzBuzz Logic |
+| 3 | พชรดนัย สุดชาติ | 673380593-1 | Unit Testing & Integration |Phacharadanai_5931|
 
 ## กระบวนการทำงานร่วมกันของทีม
 

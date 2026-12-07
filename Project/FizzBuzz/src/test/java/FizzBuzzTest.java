@@ -27,4 +27,23 @@ public class FizzBuzzTest {
     public void testNumber2ShouldBe2() {
         assertEquals("2", FizzBuzz.convert(2));
     }
+    @Test
+    public void testNumber5ShouldBeBuzz() {
+        assertEquals("Buzz", FizzBuzz.convert(5));
+    }
+
+    @Test
+    public void testNumber100ShouldBeBuzz() {
+        assertEquals("Buzz", FizzBuzz.convert(100));
+    }
+
+    @Test
+    public void testNumber15ShouldBeFizzBuzz() {
+        assertEquals("FizzBuzz", FizzBuzz.convert(15));
+    }
+
+    @Test
+    public void testNumber30ShouldBeFizzBuzz() {
+        assertEquals("FizzBuzz", FizzBuzz.convert(30));
+    }
 }

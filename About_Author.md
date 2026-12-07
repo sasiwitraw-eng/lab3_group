@@ -11,3 +11,9 @@ My personal quote: อะไรที่เกิดขึ้นแล้วย�
 Don't wait for something outside of yourself to make your dream comes true.
 I am responsible for: Buzz and FizzBuzz
 Semester 2/2569
+
+Author: นายพชรดนัย สุดชาติ
+My personal quote: life is Freedom life
+Don't wait for something outside of yourself to make your dream comes true.
+I am responsible for: Unit Testing & Integration
+Semester 2/2569
